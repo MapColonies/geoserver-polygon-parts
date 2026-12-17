@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.0.1](https://github.com/MapColonies/geoserver-polygon-parts/compare/v4.0.0...v4.0.1) (2026-12-17)
+
+
+### Helm Changes
+
+* **deps:** bump nginx subchart 2.5.0 -&gt; 2.6.1 ([#64](https://github.com/MapColonies/geoserver-polygon-parts/issues/64)) ([c7845ff](https://github.com/MapColonies/geoserver-polygon-parts/commit/c7845ffea87335e63a73dceaa07f9675d02c4e8f))
+
 ## [4.0.0](https://github.com/MapColonies/geoserver-polygon-parts/compare/v3.3.2...v4.0.0) (2026-10-27)
 
 
